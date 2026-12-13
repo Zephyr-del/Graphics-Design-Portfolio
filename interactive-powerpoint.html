@@ -1,0 +1,354 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="An interactive presentation exploring the world of graphic design.">
+    <title>The World of Graphic Design | Interactive Presentation</title>
+    <link rel="stylesheet" href="css/interactive-powerpoint.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;0,800;1,700;1,800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="presentation-header">
+        <a href="index.html" class="back-link">← PORTFOLIO</a>
+        <div class="header-label">INTERACTIVE PRESENTATION <span>●</span></div>
+        <button class="fullscreen-btn" id="fullscreenBtn">⛶ FULLSCREEN</button>
+    </header>
+
+    <main class="presentation">
+
+        <div class="top-meta">
+            <span>DESIGN STUDIES / 001</span>
+            <span>THE WORLD OF GRAPHIC DESIGN</span>
+            <span id="topCounter">01 / 10</span>
+        </div>
+
+        <div class="progress-track">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+
+        <div class="slides" id="slides">
+
+            <!-- SLIDE 1 -->
+            <section class="slide active cover-slide">
+                <div class="cover-content">
+                    <p class="eyebrow">A CREATIVE EXPLORATION</p>
+                    <h1>THE WORLD<br>OF <span>GRAPHIC</span><br><em>DESIGN.</em></h1>
+                    <p class="cover-description">
+                        Understanding the visual language that shapes
+                        how we communicate, connect and experience the world.
+                    </p>
+                    <button class="primary-btn" data-next>EXPLORE THE PRESENTATION <span>↗</span></button>
+                </div>
+                <div class="cover-art">
+                    <div class="art-circle"></div>
+                    <div class="art-square"></div>
+                    <div class="art-ring"></div>
+                    <div class="art-star">✳</div>
+                    <div class="art-number">GD<br>001</div>
+                    <div class="art-caption">CREATIVITY<br>MEETS PURPOSE.</div>
+                </div>
+                <span class="slide-side-label">VISUAL COMMUNICATION / 2026</span>
+            </section>
+
+            <!-- SLIDE 2 -->
+            <section class="slide">
+                <div class="slide-heading">
+                    <p class="eyebrow">01 / THE FOUNDATION</p>
+                    <h2>What is graphic<br><em>design?</em></h2>
+                </div>
+                <div class="definition-layout">
+                    <div class="definition-main">
+                        <span class="giant-quote">“</span>
+                        <p>Graphic design is the art and practice of combining text, images, colour and visual elements to communicate ideas and messages effectively.</p>
+                    </div>
+                    <div class="definition-side">
+                        <div class="mini-card pink">
+                            <span>01</span><h3>INFORM</h3>
+                            <p>Present information clearly and effectively.</p>
+                        </div>
+                        <div class="mini-card yellow">
+                            <span>02</span><h3>INSPIRE</h3>
+                            <p>Capture attention and encourage creativity.</p>
+                        </div>
+                        <div class="mini-card blue">
+                            <span>03</span><h3>CONNECT</h3>
+                            <p>Build relationships between ideas and audiences.</p>
+                        </div>
+                    </div>
+                </div>
+                <p class="bottom-note">GOOD DESIGN IS NOT JUST DECORATION. IT HAS A PURPOSE.</p>
+            </section>
+
+            <!-- SLIDE 3 -->
+            <section class="slide">
+                <div class="slide-heading">
+                    <p class="eyebrow">02 / A BRIEF HISTORY</p>
+                    <h2>From print to<br><em>pixels.</em></h2>
+                    <p class="heading-description">Graphic design has evolved alongside technology, culture and the ways people communicate.</p>
+                </div>
+                <div class="timeline">
+                    <article class="timeline-item">
+                        <span class="timeline-date">EARLY PRINT</span>
+                        <div class="timeline-marker">01</div>
+                        <h3>Print beginnings</h3>
+                        <p>Printing technologies helped make books, posters and printed information more accessible.</p>
+                    </article>
+                    <article class="timeline-item">
+                        <span class="timeline-date">1900s</span>
+                        <div class="timeline-marker">02</div>
+                        <h3>Modern movements</h3>
+                        <p>Movements such as Bauhaus influenced typography, layout, simplicity and functional design.</p>
+                    </article>
+                    <article class="timeline-item">
+                        <span class="timeline-date">1980s–2000s</span>
+                        <div class="timeline-marker">03</div>
+                        <h3>Digital revolution</h3>
+                        <p>Computers and design software transformed how designers created and edited graphics.</p>
+                    </article>
+                    <article class="timeline-item">
+                        <span class="timeline-date">TODAY</span>
+                        <div class="timeline-marker">04</div>
+                        <h3>Connected design</h3>
+                        <p>Websites, social media, motion graphics and AI continue to expand creative possibilities.</p>
+                    </article>
+                </div>
+                <div class="history-footer">DESIGN CHANGES. COMMUNICATION REMAINS.</div>
+            </section>
+
+            <!-- SLIDE 4 -->
+            <section class="slide">
+                <div class="slide-heading">
+                    <p class="eyebrow">03 / THE BUILDING BLOCKS</p>
+                    <h2>Elements of<br><em>design.</em></h2>
+                    <p class="heading-description">Every visual composition is built from fundamental elements.</p>
+                </div>
+                <div class="elements-grid">
+                    <article class="element-card">
+                        <div class="element-visual lines-visual"><i></i><i></i><i></i></div>
+                        <h3>LINE</h3><p>Creates direction, movement and structure.</p>
+                    </article>
+                    <article class="element-card">
+                        <div class="element-visual shape-visual"><i></i><b></b></div>
+                        <h3>SHAPE</h3><p>Organises information and creates visual identity.</p>
+                    </article>
+                    <article class="element-card">
+                        <div class="element-visual colour-visual"><i></i><i></i><i></i></div>
+                        <h3>COLOUR</h3><p>Creates mood, emotion and visual emphasis.</p>
+                    </article>
+                    <article class="element-card">
+                        <div class="element-visual type-visual">Aa</div>
+                        <h3>TYPOGRAPHY</h3><p>Gives written information personality and clarity.</p>
+                    </article>
+                    <article class="element-card">
+                        <div class="element-visual space-visual"><i></i></div>
+                        <h3>SPACE</h3><p>Creates breathing room and improves readability.</p>
+                    </article>
+                    <article class="element-card">
+                        <div class="element-visual texture-visual"></div>
+                        <h3>TEXTURE</h3><p>Adds depth, detail and visual interest.</p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- SLIDE 5 -->
+            <section class="slide">
+                <div class="slide-heading">
+                    <p class="eyebrow">04 / THE RULES OF COMPOSITION</p>
+                    <h2>Principles of<br><em>design.</em></h2>
+                </div>
+                <div class="principles-layout">
+                    <div class="principle-list">
+                        <button class="principle-btn selected" data-principle="balance">01. Balance</button>
+                        <button class="principle-btn" data-principle="contrast">02. Contrast</button>
+                        <button class="principle-btn" data-principle="hierarchy">03. Visual hierarchy</button>
+                        <button class="principle-btn" data-principle="alignment">04. Alignment</button>
+                        <button class="principle-btn" data-principle="repetition">05. Repetition</button>
+                    </div>
+                    <div class="principle-display">
+                        <div class="principle-art" id="principleArt">
+                            <div class="balance-shape one"></div>
+                            <div class="balance-shape two"></div>
+                            <div class="balance-shape three"></div>
+                        </div>
+                        <div class="principle-copy">
+                            <p class="eyebrow">DESIGN PRINCIPLE</p>
+                            <h3 id="principleTitle">Balance</h3>
+                            <p id="principleDescription">Distributes visual weight across a composition so that the design feels stable and organised.</p>
+                        </div>
+                    </div>
+                </div>
+                <p class="bottom-note">SELECT A PRINCIPLE TO EXPLORE ITS PURPOSE.</p>
+            </section>
+
+            <!-- SLIDE 6 -->
+            <section class="slide">
+                <div class="slide-heading">
+                    <p class="eyebrow">05 / THE POWER OF COLOUR</p>
+                    <h2>Colour tells<br><em>a story.</em></h2>
+                    <p class="heading-description">Colours influence mood, attention and the way audiences interpret a message.</p>
+                </div>
+                <div class="colour-layout">
+                    <div class="colour-wheel">
+                        <div class="wheel-core">COLOUR<br>THEORY</div>
+                    </div>
+                    <div class="colour-activity">
+                        <p class="eyebrow">INTERACTIVE ACTIVITY</p>
+                        <h3>Explore the mood.</h3>
+                        <p>Select a colour to see how it is commonly used in visual communication.</p>
+                        <div class="colour-options">
+                            <button class="colour-choice red-choice" data-colour="red">RED</button>
+                            <button class="colour-choice blue-choice" data-colour="blue">BLUE</button>
+                            <button class="colour-choice yellow-choice" data-colour="yellow">YELLOW</button>
+                            <button class="colour-choice green-choice" data-colour="green">GREEN</button>
+                            <button class="colour-choice purple-choice" data-colour="purple">PURPLE</button>
+                        </div>
+                        <div class="colour-result" id="colourResult">
+                            <span id="colourName">CHOOSE A COLOUR</span>
+                            <p id="colourDescription">Discover how colour can influence a design's message.</p>
+                        </div>
+                        <div class="colour-modes">
+                            <span>RGB</span><p>Used for screens and digital displays.</p>
+                            <span>CMYK</span><p>Used for professional colour printing.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SLIDE 7 -->
+            <section class="slide">
+                <div class="slide-heading">
+                    <p class="eyebrow">06 / THE ART OF LETTERS</p>
+                    <h2>Typography<br><em>speaks.</em></h2>
+                    <p class="heading-description">Typography is the arrangement and styling of text to make information readable and visually meaningful.</p>
+                </div>
+                <div class="type-comparison">
+                    <article class="type-example serif-example">
+                        <span class="type-tag">SERIF</span>
+                        <div class="type-sample">Ag</div>
+                        <h3>Traditional & expressive</h3>
+                        <p>Serif fonts have small finishing strokes. They are often used in editorial design, books and formal branding.</p>
+                        <button class="type-reveal" data-type="serif">EXPLORE EXAMPLE ↗</button>
+                    </article>
+                    <article class="type-example sans-example">
+                        <span class="type-tag">SANS SERIF</span>
+                        <div class="type-sample">Ag</div>
+                        <h3>Modern & minimal</h3>
+                        <p>Sans-serif fonts lack finishing strokes. They are commonly used in digital interfaces and contemporary branding.</p>
+                        <button class="type-reveal" data-type="sans">EXPLORE EXAMPLE ↗</button>
+                    </article>
+                </div>
+                <div class="type-result" id="typeResult">SELECT A TYPOGRAPHY STYLE TO SEE HOW IT CAN CHANGE A DESIGN.</div>
+                <p class="bottom-note">THE RIGHT TYPEFACE MAKES THE MESSAGE EASIER TO UNDERSTAND.</p>
+            </section>
+
+            <!-- SLIDE 8 -->
+            <section class="slide">
+                <div class="slide-heading">
+                    <p class="eyebrow">07 / DIGITAL GRAPHICS</p>
+                    <h2>Raster vs.<br><em>vector.</em></h2>
+                    <p class="heading-description">Two major image formats serve different creative and technical purposes.</p>
+                </div>
+                <div class="image-comparison">
+                    <article class="image-type raster-type">
+                        <div class="pixel-art">
+                            <div class="pixel-grid"></div>
+                            <span>PIXEL BASED</span>
+                        </div>
+                        <h3>RASTER</h3>
+                        <p>Made from a grid of tiny pixels. Enlarging a raster image too much can make it appear blurry or pixelated.</p>
+                        <div class="format-tags"><span>JPG</span><span>PNG</span><span>GIF</span></div>
+                        <strong>BEST FOR: PHOTOGRAPHS</strong>
+                    </article>
+                    <article class="image-type vector-type">
+                        <div class="vector-art">
+                            <div class="vector-circle"></div>
+                            <div class="vector-triangle"></div>
+                            <span>MATHEMATICAL PATHS</span>
+                        </div>
+                        <h3>VECTOR</h3>
+                        <p>Made from mathematical paths and shapes. Vector artwork can be resized without losing its sharpness.</p>
+                        <div class="format-tags"><span>SVG</span><span>AI</span><span>EPS</span></div>
+                        <strong>BEST FOR: LOGOS & ICONS</strong>
+                    </article>
+                </div>
+            </section>
+
+            <!-- SLIDE 9 -->
+            <section class="slide">
+                <div class="slide-heading">
+                    <p class="eyebrow">08 / PUTTING IT INTO PRACTICE</p>
+                    <h2>Design is<br><em>everywhere.</em></h2>
+                    <p class="heading-description">Graphic design helps organisations and individuals communicate across many platforms.</p>
+                </div>
+                <div class="application-grid">
+                    <article class="application-card poster-card">
+                        <div class="application-art poster-art"><span>MAKE<br>IT<br>MATTER.</span><i>✳</i></div>
+                        <h3>POSTERS & ADVERTISING</h3><p>Attract attention and communicate messages quickly.</p>
+                    </article>
+                    <article class="application-card brand-card">
+                        <div class="application-art brand-art"><span>FORM<span>+</span></span><small>BRAND IDENTITY</small></div>
+                        <h3>BRANDING</h3><p>Create a recognisable and consistent visual identity.</p>
+                    </article>
+                    <article class="application-card web-card">
+                        <div class="application-art web-art"><div class="web-bar"></div><div class="web-lines"></div><div class="web-block"></div></div>
+                        <h3>WEBSITES & DIGITAL MEDIA</h3><p>Organise information and improve digital experiences.</p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- SLIDE 10 -->
+            <section class="slide quiz-slide">
+                <div class="slide-heading">
+                    <p class="eyebrow">09 / TEST YOUR KNOWLEDGE</p>
+                    <h2>Are you a<br><em>design thinker?</em></h2>
+                    <p class="heading-description">Complete this short quiz to see what you've learned.</p>
+                </div>
+
+                <div class="quiz-container" id="quizContainer">
+                    <div class="quiz-top">
+                        <span id="questionNumber">QUESTION 01 / 05</span>
+                        <span id="quizScore">SCORE: 0</span>
+                    </div>
+                    <div class="quiz-question" id="quizQuestion">Which image format is best suited for a logo that needs to be resized?</div>
+                    <div class="quiz-options" id="quizOptions">
+                        <button class="quiz-option" data-answer="0">JPG</button>
+                        <button class="quiz-option" data-answer="1">SVG</button>
+                        <button class="quiz-option" data-answer="2">GIF</button>
+                        <button class="quiz-option" data-answer="3">BMP</button>
+                    </div>
+                    <p class="quiz-feedback" id="quizFeedback" aria-live="polite">SELECT AN ANSWER TO CONTINUE.</p>
+                    <button class="primary-btn quiz-next" id="quizNext" disabled>NEXT QUESTION →</button>
+                </div>
+
+                <div class="quiz-complete" id="quizComplete" hidden>
+                    <span class="eyebrow">PRESENTATION COMPLETE</span>
+                    <div class="final-score" id="finalScore">0/5</div>
+                    <h3 id="finalMessage">Well done!</h3>
+                    <p id="finalDescription">You've completed the graphic design challenge.</p>
+                    <button class="primary-btn" id="restartQuiz">TRY AGAIN ↻</button>
+                </div>
+            </section>
+
+        </div>
+
+        <footer class="presentation-controls">
+            <div class="control-left">
+                <span class="keyboard-hint">USE ← → TO NAVIGATE</span>
+            </div>
+            <div class="control-buttons">
+                <button class="nav-btn" id="prevBtn" disabled>← PREVIOUS</button>
+                <span class="slide-counter" id="slideCounter">01 / 10</span>
+                <button class="nav-btn next-nav" id="nextBtn">NEXT →</button>
+            </div>
+        </footer>
+
+    </main>
+
+    <script src="js/interactive-powerpoint.js"></script>
+</body>
+</html>
